@@ -10,9 +10,6 @@ help: ## This help.
 clean:
 	rm -rf generated/
 
-virtenv:
-	python3 -m venv venv && source venv/bin/activate
-
 setup:
 	pip3 install --upgrade pip && \
 	pip3 install --force-reinstall -r requirements.txt && \
