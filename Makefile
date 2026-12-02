@@ -11,6 +11,7 @@ clean:
 	rm -rf generated/
 
 setup:
+	pip3 install --upgrade pip && \
 	pip3 install --force-reinstall -r requirements.txt && \
 	pip3 install --upgrade --force-reinstall mkdocs-materialx
 
